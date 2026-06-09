@@ -1,0 +1,9 @@
+id,name,budget_share_low,budget_share_mode,budget_share_high,supply_responsiveness_low,supply_responsiveness_mode,supply_responsiveness_high,incidence_low,incidence_mode,incidence_high,dependency_risk_low,dependency_risk_mode,dependency_risk_high,basis
+HOUSING,Housing,0.30,0.36,0.42,0.50,0.70,0.90,0.60,0.75,0.90,0.05,0.15,0.30,BLS CEX lower-income housing share; supply-constrained so capacity lowers price; regressive burden; mostly domestic construction
+ENERGY,Energy (utilities + fuel),0.08,0.11,0.16,0.50,0.70,0.90,0.60,0.75,0.90,0.20,0.35,0.55,BLS CEX utilities+gasoline; generation/capacity responsive; regressive; partial mineral/tech import exposure
+CHILDCARE,Childcare,0.10,0.18,0.30,0.50,0.70,0.90,0.70,0.85,0.95,0.02,0.08,0.20,Heavy conditional burden for families with young children; slots/workforce responsive; enables labor-force participation; domestic labor
+FOOD,Food,0.10,0.13,0.18,0.30,0.50,0.70,0.60,0.78,0.90,0.20,0.35,0.50,BLS CEX food share; agricultural capacity responds slowly; regressive; fertilizer/input import exposure (Hormuz transit)
+TRANSPORT,Transportation,0.13,0.16,0.20,0.25,0.45,0.65,0.50,0.65,0.80,0.20,0.40,0.60,BLS CEX transportation; vehicle/transit costs partly responsive; vehicle/fuel/chip import exposure
+HEALTHCARE,Healthcare,0.06,0.08,0.12,0.10,0.25,0.45,0.40,0.60,0.80,0.30,0.45,0.65,BLS CEX out-of-pocket; cost structural rather than capacity-responsive; API/device import exposure
+BROADBAND,Broadband/telecom,0.02,0.03,0.05,0.40,0.60,0.80,0.40,0.60,0.80,0.30,0.45,0.60,Small budget share; infrastructure buildout responsive; network-equipment import exposure
+HIGHERED,Higher education,0.02,0.04,0.07,0.20,0.35,0.55,0.40,0.55,0.75,0.05,0.15,0.30,Small budget share; cost not simply capacity-responsive; mostly domestic provision

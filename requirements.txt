@@ -1,0 +1,6 @@
+# Core engine, scorer, reports, and tests run on the Python standard library
+# alone (Python 3.8+). No installation is required to reproduce the numbers.
+#
+# The figure layer (figures.py) is the only optional dependency:
+
+matplotlib>=3.5    # optional; only needed to render fig1-fig3 in report.py

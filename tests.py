@@ -18,7 +18,7 @@ CFG = {
 
 
 def load():
-    goods = engine.load_goods(os.path.join(HERE, "goods.csv"))
+    goods = engine.load_goods(os.path.join(HERE, "goods_calibrated.csv"))
     instruments = engine.load_instruments(os.path.join(HERE, "instruments.csv"))
     return goods, instruments
 
@@ -69,10 +69,32 @@ def test_exposure_sorted():
     print("PASS exposure cross-check ranking is sorted descending")
 
 
+def test_deploy_reproducible():
+    import deploy
+    doms = deploy.load_domains(os.path.join(HERE, "deploy_inputs.csv"))
+    a = deploy.run(doms, deploy.CONFIG)
+    b = deploy.run(doms, deploy.CONFIG)
+    for ra, rb in zip(a, b):
+        assert abs(ra["median"] - rb["median"]) < 1e-9, "deploy non-reproducible"
+    print("PASS deploy reproducible: identical seed -> identical scores")
+
+
+def test_deploy_healthcare_demoted():
+    import deploy
+    doms = deploy.load_domains(os.path.join(HERE, "deploy_inputs.csv"))
+    res = {r["domain"]["id"]: r for r in deploy.run(doms, deploy.CONFIG)}
+    assert res["HEALTHCARE"]["median"] < res["HOUSING"]["median"], "healthcare not below housing"
+    assert res["HEALTHCARE"]["tier"] >= 2, "healthcare not demoted"
+    assert res["HOUSING"]["tier"] == 1, "housing not top tier"
+    print("PASS deploy demotes healthcare (low supply-responsiveness), housing top tier")
+
+
 if __name__ == "__main__":
     test_reproducible()
     test_open_trade_is_zero_baseline()
     test_trade_vs_hedge_discrimination()
     test_budget_respected()
     test_exposure_sorted()
+    test_deploy_reproducible()
+    test_deploy_healthcare_demoted()
     print("\nAll tests passed.")

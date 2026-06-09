@@ -14,18 +14,14 @@ import os
 import sys
 from datetime import datetime, timezone
 
+import config
 import engine
+import validate
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "outputs")
 
-CONFIG = {
-    "horizon_years": 20,
-    "discount_rate": (0.02, 0.04, 0.07),   # real rate band (Section 4.4)
-    "n_draws": 20000,
-    "seed": 20260605,
-    "capacity_budget_usd_m": 12000,        # PV $M available for hedge premiums
-    "crosscheck_top_k": 8,
-}
+CONFIG = config.load("resilience")
 
 
 def fmt(x):
@@ -115,17 +111,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--draws", type=int, default=CONFIG["n_draws"])
     ap.add_argument("--seed", type=int, default=CONFIG["seed"])
-    ap.add_argument("--goods", default=os.path.join(HERE, "goods.csv"))
+    ap.add_argument("--goods", default=os.path.join(HERE, "goods_calibrated.csv"))
     ap.add_argument("--instruments", default=os.path.join(HERE, "instruments.csv"))
     args = ap.parse_args()
 
     cfg = dict(CONFIG); cfg["n_draws"] = args.draws; cfg["seed"] = args.seed
+    import csv as _csv
+    validate.check("goods", validate.validate_goods(list(_csv.DictReader(open(args.goods, encoding="utf-8")))))
+    validate.check("instruments", validate.validate_instruments(list(_csv.DictReader(open(args.instruments, encoding="utf-8")))))
     goods = engine.load_goods(args.goods)
     instruments = engine.load_instruments(args.instruments)
     data = engine.run(goods, instruments, cfg)
 
-    md = os.path.join(HERE, "rpv_results.md")
-    csvp = os.path.join(HERE, "rpv_results.csv")
+    os.makedirs(OUT, exist_ok=True)
+    md = os.path.join(OUT, "rpv_results.md")
+    csvp = os.path.join(OUT, "rpv_results.csv")
     write_markdown(md, data, cfg)
     write_csv(csvp, data)
 

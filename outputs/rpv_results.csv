@@ -1,0 +1,20 @@
+id,name,sector,confidence,decision,chosen_instrument,nrv_p10,nrv_median,nrv_p90,exposure_p10,exposure_median,exposure_p90,priority_score,chosen_cost_pv
+GA,Gallium,Semiconductors/defense,hard,HEDGE (robust),full_reshore,85944.5,206064.8,433511.8,86112.2,206207.5,433810.9,85944.5,123.9
+GE,Germanium,Fiber/IR optics/semiconductors,hard,HEDGE (robust),full_reshore,45164.8,112476.7,238936.4,45308.5,112682.3,239250.7,45164.8,150.0
+REE,Rare-earth magnets/separation,Defense/EV/electronics,hard,HEDGE (robust),full_reshore,400007.2,936149.5,1894477.4,404753.6,940759.6,1899140.8,400007.2,3375.8
+W,Tungsten,Tooling/munitions/aerospace,hard,HEDGE (robust),full_reshore,88448.7,223339.7,484283.0,89856.8,224677.0,485668.8,88448.7,954.0
+GR,Natural graphite/anode,Batteries/defense,hard,HEDGE (robust),full_reshore,128905.8,308771.8,658749.1,131063.9,310718.0,661105.1,128905.8,1614.5
+Y,Yttrium,Defense/electronics/phosphors,hard,HEDGE (robust),full_reshore,36606.1,95546.3,208434.9,36955.8,95892.9,208925.9,36606.1,271.1
+SB,Antimony,Munitions/flame retardant/semis,hard,HEDGE (robust),full_reshore,31205.5,80679.0,177864.0,32085.5,81616.7,178612.7,31205.5,645.8
+HEP,Heparin API (porcine),Pharma/anticoagulant,hard,HEDGE (robust),full_reshore,37972.8,97270.0,212463.5,39889.6,99248.0,214458.4,37972.8,1386.2
+BLAC,Beta-lactam APIs (6-APA),Pharma/antibiotics,hard,HEDGE (robust),full_reshore,42581.2,109118.4,236575.8,45439.0,112002.6,239365.8,42581.2,2228.8
+VAN,Vancomycin API,Pharma/last-resort antibiotic,hard,HEDGE (robust),full_reshore,21262.2,54933.5,119474.2,22166.9,55842.4,120433.9,21262.2,668.6
+MG,Magnesium metal,Defense alloys/aluminum,medium,HEDGE (robust),full_reshore,28857.0,81308.9,189335.5,29791.4,82209.6,190283.5,17314.2,642.1
+ADV,Advanced logic chips (<7nm),Semiconductors,medium,HEDGE (robust),full_reshore,737429.4,2226508.1,5494235.7,816692.9,2306538.1,5586962.7,442457.7,58710.2
+LI,Lithium chemicals,Batteries,soft,HEDGE (robust),warm_capacity,20340.6,59349.1,143469.3,21468.1,62001.7,149382.9,6102.2,269.1
+SOLAR,Solar PV modules,Energy,medium,HEDGE (robust),warm_capacity,1781.2,13094.7,38143.5,5487.1,16854.6,43394.4,1068.7,2476.8
+ACET,Acetaminophen API,Pharma/analgesic,medium,HEDGE (robust),full_reshore,5396.9,17461.0,42753.0,6226.8,18280.3,43652.4,3238.1,550.4
+ELEC,Consumer electronics assembly,Electronics,soft,COLLECT DATA,stockpile,-2701.5,543.6,5658.6,1572.4,5482.7,14804.7,163.1,2348.4
+APP,Apparel and textiles,Consumer,soft,TRADE,open_trade,0.0,0.0,0.0,28.3,279.5,1006.8,0.0,
+FURN,Furniture,Consumer,soft,TRADE,open_trade,0.0,0.0,0.0,21.8,223.9,816.6,0.0,
+OIL,Crude oil via Strait of Hormuz,Energy,hard,COLLECT DATA,warm_capacity,-32860.5,615250.5,1830138.3,76648.8,724627.6,1963209.4,615250.5,76445.6

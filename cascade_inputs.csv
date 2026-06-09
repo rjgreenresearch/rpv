@@ -1,0 +1,20 @@
+id,downstream_base_usd_m_low,downstream_base_usd_m_mode,downstream_base_usd_m_high,halt_fraction_low,halt_fraction_mode,halt_fraction_high,basis
+GA,8000,25000,60000,0.30,0.50,0.80,RF/radar/EW and compound-semi subset of US chip-enabled output (SIA 2025 US sales ~$318B); gallium hard to substitute fast
+GE,6000,18000,45000,0.25,0.45,0.70,Fiber-optic + IR/defense optics + semi subset; USGS MCS 2025
+REE,30000,90000,200000,0.30,0.55,0.80,Defense systems (missiles/aircraft/subs) + EV motors + electronics + wind dependent on NdFeB magnets; ~93% magnet share China
+W,10000,35000,90000,0.20,0.40,0.65,Carbide tooling across US manufacturing + munitions; China ~80-83%
+GR,15000,45000,110000,0.25,0.45,0.70,Li-ion battery/EV/grid/defense-power output dependent on graphite anode; China ~85-90% anode
+Y,3000,12000,35000,0.25,0.45,0.70,Defense electronics/phosphors/specialty; 100% US import reliance ~93% China
+SB,4000,15000,40000,0.20,0.40,0.65,Munitions primers + flame retardants + semis; China ~60% + export controls
+HEP,8000,25000,60000,0.30,0.55,0.80,Surgical/dialysis anticoagulation dependent on heparin; no substitute for many uses (US hospital care ~$1.5T)
+BLAC,8000,25000,60000,0.25,0.50,0.75,Front-line antibiotic treatment value dependent on beta-lactams (US Rx ~$400B)
+VAN,4000,14000,35000,0.30,0.55,0.80,Last-resort antibiotic; high criticality, low substitutability
+MG,6000,20000,55000,0.20,0.40,0.65,Aluminum-alloy/aerospace/auto output dependent on Mg metal
+ADV,150000,500000,1500000,0.20,0.40,0.70,Economy-wide chip-enabled output (global semis ~$700B; downstream multiple far larger); Taiwan concentration
+LI,10000,35000,90000,0.15,0.35,0.60,Battery/EV output dependent on lithium chemicals; diversifying supply lowers halt
+SOLAR,6000,20000,50000,0.10,0.25,0.50,Energy buildout dependent on PV modules; substitutable with other generation
+ELEC,3000,12000,35000,0.05,0.15,0.40,Consumer-electronics value; elastic alternative assembly (Vietnam/Mexico/India)
+APP,500,3000,10000,0.02,0.08,0.25,Apparel; fully elastic, minimal cascade
+FURN,400,2500,8000,0.02,0.08,0.25,Furniture; elastic, low cascade
+ACET,2000,8000,22000,0.10,0.30,0.55,Analgesic treatment value; substitutable analgesics lower halt
+OIL,80000,220000,500000,0.60,0.80,1.00,Annual US output drag from a sustained Strait of Hormuz oil disruption (Dallas Fed ~0.2-0.3pp GDP/quarter; ACoM ~$115B/yr at 0.5pp; Oxford Economics severe = contraction); ~20% global oil + ~33% seaborne fertilizer transit

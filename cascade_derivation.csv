@@ -1,0 +1,20 @@
+id,base_low,base_mode,base_high,halt_low,halt_mode,halt_high,cascade_low,cascade_mode,cascade_high,basis
+GA,8000,25000,60000,0.30,0.50,0.80,2400,12500,48000,RF/radar/EW and compound-semi subset of US chip-enabled output (SIA 2025 US sales ~$318B); gallium hard to substitute fast
+GE,6000,18000,45000,0.25,0.45,0.70,1500,8100,31500,Fiber-optic + IR/defense optics + semi subset; USGS MCS 2025
+REE,30000,90000,200000,0.30,0.55,0.80,9000,49500,160000,Defense systems (missiles/aircraft/subs) + EV motors + electronics + wind dependent on NdFeB magnets; ~93% magnet share China
+W,10000,35000,90000,0.20,0.40,0.65,2000,14000,58500,Carbide tooling across US manufacturing + munitions; China ~80-83%
+GR,15000,45000,110000,0.25,0.45,0.70,3750,20250,77000,Li-ion battery/EV/grid/defense-power output dependent on graphite anode; China ~85-90% anode
+Y,3000,12000,35000,0.25,0.45,0.70,750,5400,24500,Defense electronics/phosphors/specialty; 100% US import reliance ~93% China
+SB,4000,15000,40000,0.20,0.40,0.65,800,6000,26000,Munitions primers + flame retardants + semis; China ~60% + export controls
+HEP,8000,25000,60000,0.30,0.55,0.80,2400,13750,48000,Surgical/dialysis anticoagulation dependent on heparin; no substitute for many uses (US hospital care ~$1.5T)
+BLAC,8000,25000,60000,0.25,0.50,0.75,2000,12500,45000,Front-line antibiotic treatment value dependent on beta-lactams (US Rx ~$400B)
+VAN,4000,14000,35000,0.30,0.55,0.80,1200,7700,28000,Last-resort antibiotic; high criticality
+MG,6000,20000,55000,0.20,0.40,0.65,1200,8000,35750,Aluminum-alloy/aerospace/auto output dependent on Mg metal
+ADV,150000,500000,1500000,0.20,0.40,0.70,30000,200000,1050000,Economy-wide chip-enabled output (global semis ~$700B; downstream multiple far larger); Taiwan concentration
+LI,10000,35000,90000,0.15,0.35,0.60,1500,12250,54000,Battery/EV output dependent on lithium chemicals; diversifying supply lowers halt
+SOLAR,6000,20000,50000,0.10,0.25,0.50,600,5000,25000,Energy buildout dependent on PV modules; substitutable with other generation
+ACET,2000,8000,22000,0.10,0.30,0.55,200,2400,12100,Analgesic treatment value; substitutable analgesics lower halt
+ELEC,3000,12000,35000,0.05,0.15,0.40,150,1800,14000,Consumer-electronics value; elastic alternative assembly (Vietnam/Mexico/India)
+APP,500,3000,10000,0.02,0.08,0.25,10,240,2500,Apparel; fully elastic
+FURN,400,2500,8000,0.02,0.08,0.25,8,200,2000,Furniture; elastic
+OIL,80000,220000,500000,0.60,0.80,1.00,48000,176000,500000,Annual US output drag from a sustained Strait of Hormuz oil disruption (Dallas Fed ~0.2-0.3pp GDP/quarter; ACoM ~$115B/yr at 0.5pp; Oxford Economics severe = contraction); ~20% global oil + ~33% seaborne fertilizer transit
